@@ -1,0 +1,1 @@
+# Mcd-trade-licence
